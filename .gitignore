@@ -1,0 +1,16 @@
+# Third-party copyrighted PDFs (research papers, references) — not ours to redistribute
+*.pdf
+
+# Saved-webpage dump (287 downloaded browser assets, not original work)
+sd card symbol_files/
+sd card symbol.html
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+
+# Microsoft Office lock / temp files
+~$*
+*.tmp
